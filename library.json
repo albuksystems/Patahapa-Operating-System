@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "name": "\ud83d\ude80 Startup & Validation",
+      "items": [
+        {
+          "id": 1,
+          "title": "Startup Idea Validation",
+          "stage": "Current Phase",
+          "prompt": "Act as a startup advisor. Evaluate PataHapa.co.ke. Analyze strengths, weaknesses, market demand, monetization potential, risks, opportunities and next steps."
+        },
+        {
+          "id": 2,
+          "title": "Business Model Analysis",
+          "stage": "Current Phase",
+          "prompt": "Act as a startup CFO and recommend sustainable revenue models for PataHapa.co.ke."
+        }
+      ]
+    },
+    {
+      "name": "\ud83d\udcc8 Growth & Acquisition",
+      "items": [
+        {
+          "id": 6,
+          "title": "Business Listing Outreach",
+          "stage": "Current Phase",
+          "prompt": "Write a friendly and professional message inviting business owners to list their businesses on PataHapa.co.ke. Explain visibility, local reach, benefits and a call to action."
+        },
+        {
+          "id": 10,
+          "title": "Growth Strategy",
+          "stage": "Current Phase",
+          "prompt": "Create a roadmap for growing PataHapa from 100 to 1000 businesses including KPIs and milestones."
+        }
+      ]
+    },
+    {
+      "name": "\ud83d\udce3 Marketing",
+      "items": [
+        {
+          "id": 11,
+          "title": "Landing Page Copy",
+          "stage": "Current Phase",
+          "prompt": "Write persuasive landing page content for PataHapa.co.ke including hero section, benefits, how it works and CTA."
+        },
+        {
+          "id": 13,
+          "title": "WhatsApp Campaign",
+          "stage": "Current Phase",
+          "prompt": "Create a 14-day WhatsApp marketing campaign to attract businesses and buyers."
+        }
+      ]
+    },
+    {
+      "name": "\ud83d\udcb0 Investor Relations",
+      "items": [
+        {
+          "id": 17,
+          "title": "Investor Pitch Creation",
+          "stage": "Future Phase",
+          "prompt": "Act as an experienced startup investor and generate an investor-ready pitch for PataHapa.co.ke."
+        },
+        {
+          "id": 19,
+          "title": "Fundraising Deck Builder",
+          "stage": "Future Phase",
+          "prompt": "Build a 10-slide fundraising deck for PataHapa.co.ke."
+        }
+      ]
+    },
+    {
+      "name": "\ud83e\udde0 Knowledge Base",
+      "items": [
+        {
+          "id": 101,
+          "title": "Vision & Mission",
+          "stage": "Permanent",
+          "prompt": "Store and update the vision, mission and long-term objectives of PataHapa."
+        },
+        {
+          "id": 102,
+          "title": "Lessons Learned",
+          "stage": "Permanent",
+          "prompt": "Document key business, marketing and technical lessons learned."
+        }
+      ]
+    }
+  ]
+}
