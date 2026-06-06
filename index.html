@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PataHapa Operating System v3.1</title><style>
+
+:root{
+--gold:#d4af37;
+--black:#111111;
+--card:#1b1b1b;
+--border:#333333;
+--text:#f5f5f5;
+--success:#28a745;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:var(--black);
+color:var(--text);
+display:flex;
+min-height:100vh;
+}
+
+.sidebar{
+width:260px;
+background:#0a0a0a;
+padding:20px;
+border-right:1px solid var(--border);
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:var(--gold);
+margin-bottom:30px;
+}
+
+.nav-item{
+display:block;
+padding:12px;
+margin-bottom:8px;
+border-radius:8px;
+text-decoration:none;
+color:#ddd;
+}
+
+.nav-item:hover{
+background:#222;
+color:var(--gold);
+}
+
+.main{
+flex:1;
+padding:25px;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.search{
+padding:12px;
+width:100%;
+max-width:450px;
+background:#222;
+border:none;
+border-radius:10px;
+color:white;
+}
+
+.section-title{
+margin:25px 0 15px;
+color:var(--gold);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:12px;
+padding:18px;
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.card ul{
+margin-left:18px;
+line-height:1.8;
+}
+
+.metric{
+font-size:28px;
+font-weight:bold;
+color:var(--gold);
+}
+
+.metric-label{
+font-size:13px;
+color:#aaa;
+}
+
+.button{
+display:inline-block;
+margin-top:12px;
+padding:10px 15px;
+background:var(--gold);
+color:black;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.footer{
+margin-top:40px;
+text-align:center;
+color:#777;
+}
+
+@media(max-width:768px){
+
+body{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+border-right:none;
+border-bottom:1px solid var(--border);
+}
+
+}
+
+</style></head><body><div class="sidebar"><div class="logo">🚀 PataHapa OS</div><a href="#" class="nav-item">🏠 Dashboard</a>
+<a href="#" class="nav-item">🤝 Agent Center</a>
+<a href="#" class="nav-item">🏪 Business Acquisition</a>
+<a href="#" class="nav-item">📚 Prompt Library</a>
+<a href="#" class="nav-item">📣 Marketing Center</a>
+<a href="#" class="nav-item">🧠 Knowledge Vault</a>
+<a href="#" class="nav-item">🤝 Partnerships</a>
+<a href="#" class="nav-item">💰 Investor Center</a>
+<a href="#" class="nav-item">⚙ Settings</a>
+
+</div><div class="main"><div class="header"><h1>Founder Dashboard</h1><input
+class="search"
+placeholder="Search prompts, notes, templates..."
+
+«»
+
+</div><h2 class="section-title">🎯 Current Sprint</h2><div class="card">
+<ul>
+<li>☐ DNS fully operational</li>
+<li>☐ Recruit first 5 agents</li>
+<li>☐ Onboard first 25 businesses</li>
+<li>☐ Launch promotions module</li>
+<li>☐ Create first business success story</li>
+</ul>
+</div><h2 class="section-title">✅ Today's Tasks</h2><div class="card">
+<ul>
+<li>☐ Follow up DNS support ticket</li>
+<li>☐ Recruit 1 new agent</li>
+<li>☐ Generate agent card</li>
+<li>☐ Contact 5 businesses</li>
+<li>☐ Publish WhatsApp campaign</li>
+</ul>
+</div><h2 class="section-title">📊 Growth Scoreboard</h2><div class="grid"><div class="card">
+<div class="metric">0 / 25</div>
+<div class="metric-label">Businesses Listed</div>
+</div><div class="card">
+<div class="metric">0 / 5</div>
+<div class="metric-label">Agents Recruited</div>
+</div><div class="card">
+<div class="metric">0</div>
+<div class="metric-label">Promotions Created</div>
+</div><div class="card">
+<div class="metric">KES 0</div>
+<div class="metric-label">Revenue</div>
+</div></div><h2 class="section-title">⚡ Quick Actions</h2><div class="grid"><div class="card">
+<h3>📋 New Prompt</h3>
+<p>Create and save reusable prompts.</p>
+<a href="#" class="button">Open</a>
+</div><div class="card">
+<h3>🤝 Agent Network</h3>
+<p>Recruit agents and manage cards.</p>
+<a href="#" class="button">Open</a>
+</div><div class="card">
+<h3>🏪 Business Outreach</h3>
+<p>Acquire and manage listings.</p>
+<a href="#" class="button">Open</a>
+</div><div class="card">
+<h3>💰 Investor Pitch</h3>
+<p>Create investor-ready materials.</p>
+<a href="#" class="button">Open</a>
+</div></div><h2 class="section-title">📚 Core Libraries</h2><div class="grid"><div class="card">
+<h3>🤝 Agent Center</h3>
+<p>Recruitment, cards, commissions and territories.</p>
+</div><div class="card">
+<h3>🏪 Business Acquisition</h3>
+<p>Track prospects, follow-ups and listings.</p>
+</div><div class="card">
+<h3>📚 Prompt Library</h3>
+<p>Growth, marketing, investor and operations prompts.</p>
+</div><div class="card">
+<h3>📣 Marketing Center</h3>
+<p>Campaigns, ads and social media content.</p>
+</div><div class="card">
+<h3>🧠 Knowledge Vault</h3>
+<p>Lessons learned, experiments and technical notes.</p>
+</div><div class="card">
+<h3>💰 Investor Center</h3>
+<p>Pitch decks, one-pagers and fundraising materials.</p>
+</div></div><div class="footer">PataHapa Operating System v3.1<br>
+Founder Command Center
+
+</div></div></body>
+</html>
